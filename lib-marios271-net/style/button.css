@@ -1,0 +1,64 @@
+.button-normal {
+    background-color: var(--button-color, #555555);
+    color: var(--text-color, #ffffff);
+    font-size: var(--button-font-size, 20px);
+    border: none;
+    outline: none;
+    padding: var(--button-padding, 12px 20px);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.button-normal:hover:enabled { filter: brightness(80%); }
+.button-normal:active:enabled {
+    filter: brightness(70%);
+    scale: 90%;
+}
+.button-normal:disabled {
+    filter: brightness(70%);
+    cursor: not-allowed;
+}
+
+
+.button-accent {
+    background-color: var(--accent-color, #aaaaaa);
+    color: var(--text-color, #ffffff);
+    font-size: var(--button-font-size, 20px);
+    border: none;
+    outline: none;
+    padding: var(--button-padding, 12px 20px);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.button-accent:hover:enabled { filter: brightness(80%); }
+.button-accent:active:enabled {
+    filter: brightness(70%);
+    scale: 90%;
+}
+.button-accent:disabled {
+    filter: brightness(70%);
+    cursor: not-allowed;
+}
+
+
+.button-outline {
+    background-color: transparent;
+    color: var(--accent-color, #aaaaaa);
+    font-size: var(--button-font-size, 20px);
+    border: none;
+    outline: solid 2px var(--accent-color, #aaaaaa);
+    padding: var(--button-padding, 12px 20px);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.button-outline:hover:enabled { filter: brightness(80%); }
+.button-outline:active:enabled {
+    filter: brightness(70%);
+    scale: 90%;
+}
+.button-outline:disabled {
+    filter: brightness(70%);
+    cursor: not-allowed;
+}

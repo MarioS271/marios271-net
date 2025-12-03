@@ -1,0 +1,29 @@
+.link-normal {
+    color: var(--link-color, #888888);
+    transition: 0.2s;
+}
+.link-normal:hover {
+    filter: brightness(70%);
+    cursor: pointer;
+}
+.link-normal:active { font-size: 90%; }
+
+.link-accent {
+    color: var(--accent-color, #aaaaaa);
+    transition: 0.3s;
+}
+.link-accent:hover {
+    filter: brightness(70%);
+    cursor: pointer;
+}
+.link-accent:active { font-size: 90%; }
+
+.link-accent-hoveronly {
+    color: var(--link-color, #888888);
+    transition: 0.3s;
+}
+.link-accent-hoveronly:hover {
+    color: var(--accent-color, #aaaaaa);
+    cursor: pointer;
+}
+.link-accent-hoveronly:active { font-size: 90%; }

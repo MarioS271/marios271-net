@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <title>MarioS271 - Homepage</title>
+    <link rel="icon" href="https://src.marios271.net/icon.ico">
+
+    <link rel="stylesheet" href="https://lib.marios271.net/style/text.css">
+    <link rel="stylesheet" href="https://lib.marios271.net/style/background.css">
+    <link rel="stylesheet" href="https://lib.marios271.net/style/link.css">
+    <link rel="stylesheet" href="https://lib.marios271.net/style/button.css">
+    <link rel="stylesheet" href="https://src.marios271.net/style/button-container.css">
+    
+    <link rel="stylesheet" href="https://src.marios271.net/style/header.css">
+    <script defer src="https://src.marios271.net/script/header.js"></script>
+
+    <link rel="stylesheet" href="https://src.marios271.net/style/footer.css">
+
+    <script src="https://src.marios271.net/script/init-accent-color.js"></script>
+    <script defer src="https://src.marios271.net/script/redirect.js"></script>
+    <script defer src="https://src.marios271.net/script/fetchDiscordStatus.js"></script>
+
+    <link rel="stylesheet" href="https://lib.marios271.net/constraint/prevent-text-selection.css">
+    <script defer src="https://lib.marios271.net/constraint/prevent-image-dragging.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="header-bar">
+            <img id="header-logo" src="https://src.marios271.net/logo.png" alt="logo">
+            <div id="header-branding-interaction" onclick="redirect('https://www.marios271.net/')"></div>
+            <b id="header-branding">MarioS271</b>
+
+            <ul class="header-links">
+                <li class="header-link-item">&nbsp;<a class="link-accent-hoveronly" onclick="window.open('https://github.com/MarioS271/', '_blank')">GitHub</a>&nbsp;</li>
+                <li class="header-link-item">&nbsp;<a class="link-accent-hoveronly" onclick="window.open('https://license.marios271.net', '_blank')">License</a>&nbsp;</li>
+            </ul>
+            <div class="hb-menu">
+                <span class="hb-bar" id="hb-bar-1"></span>
+                <span class="hb-bar" id="hb-bar-2"></span>
+                <span class="hb-bar" id="hb-bar-3"></span>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="content">
+            <br>
+            <div class="section">
+                <p>Projekte</p>
+                <div class="btn-container">
+                    <button class="button-accent" onclick="window.open('https://formel-atlas.marios271.net')">Formel-Atlas</button>
+                    <button class="button-accent" onclick="window.open('https://undertale-surface.marios271.net')">Undertale - The Surface</button>
+                </div>
+                <div class="btn-container">
+                    
+                    <button class="button-outline" onclick="window.open('https://github.com/MarioS271/CargoFS')">CargoFS</button>
+                    <button class="button-outline" onclick="window.open('https://github.com/MarioS271/100_Days')">100 Days</button>
+                </div>
+            </div>
+            <br>
+            <br>
+            <div class="section">
+                <p>Andere Links</p>
+                <div class="btn-container">
+                    <button class="button-normal" onclick="window.open('https://modrinth.com/user/marios271')">Minecraft Java Mods</button>
+                </div>
+            </div><br>
+            <br>
+            <br>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; MarioS271 <span id="currentYear"></span> / Licensed with the
+            <a class="link-normal text-underline" onclick="window.open('https://license.marios271.net')">MarioS271 License</a>
+        </p>
+    </footer>
+</body>
+</html>
+<script defer>
+document.getElementById("currentYear").textContent = new Date().getFullYear();
+if (window.innerWidth <= 400) { alert('This screen is too small to properly display this webpage.\nSorry. ☹️'); }
+</script>
+<style>
+@media(max-width: 400px) { * { display: none; } }
+html { color-scheme: dark; }
+
+:root {
+    --font-family: Poppins;
+    --font-size: 27px;
+    --button-font-size: 19px;
+    
+    --background-color: #202020;
+    --container-color: #404040;
+    --text-color: #ffffff;
+    --link-color: #ffffff;
+
+    --button-padding: 14px 20px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+main .content {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+    text-align: center;
+}
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+</style>

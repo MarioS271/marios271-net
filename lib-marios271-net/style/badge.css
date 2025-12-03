@@ -1,0 +1,50 @@
+.badge {
+    scale: 120%;
+    border-radius: 6px;
+}
+.badge-small {
+    border-radius: 6px;
+}
+.badge-large {
+    scale: 150%;
+    border-radius: 6px;
+}
+
+.badge-clickable {
+    scale: 120%;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+.badge-clickable:hover {
+    cursor: pointer;
+    filter: brightness(85%);
+}
+.badge-clickable:active {
+    filter: brightness(70%);
+    scale: 110%;
+}
+.badge-small-clickable {
+    border-radius: 6px;
+    transition: 0.2s;
+}
+.badge-small-clickable:hover {
+    cursor: pointer;
+    filter: brightness(85%);
+}
+.badge-small-clickable:active {
+    filter: brightness(70%);
+    scale: 90%;
+}
+.badge-large-clickable {
+    scale: 150%;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+.badge-large-clickable:hover {
+    cursor: pointer;
+    filter: brightness(85%);
+}
+.badge-large-clickable:active {
+    filter: brightness(70%);
+    scale: 140%;
+}

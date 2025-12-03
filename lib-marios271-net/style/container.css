@@ -1,0 +1,18 @@
+.container {
+    background-color: var(--container-color, #3a3a3a);
+    border-radius: 26px;
+    display: inline-block;
+    padding: var(--container-padding, 15px);
+    margin: var(--container-margin, 20px);
+}
+.container-fixed {
+    width: var(--container-width);
+    height: var(--container-height);
+    min-width: var(--container-min-width);
+    min-height: var(--container-min-height);
+    background-color: var(--container-color, #3a3a3a);
+    border-radius: 26px;
+    display: inline-block;
+    padding: var(--container-padding, 15px);
+    margin: var(--container-margin, 20px);
+}
