@@ -4,15 +4,23 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UTS Protective License</title>
-    <link rel="icon" href="undertale-surface/favicon.ico">
+    <link rel="icon" href="src/undertale-surface/favicon.ico">
 
+    <link rel="stylesheet" type="text/css" href="https://cartr.gitlab.io/undertale-fonts/webfonts/stylesheet.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
     <link rel="stylesheet" href="https://lib.marios271.net/style/text.css">
     <link rel="stylesheet" href="https://lib.marios271.net/style/background.css">
     <link rel="stylesheet" href="https://lib.marios271.net/style/container.css">
-    <link rel="stylesheet" type="text/css" href="https://cartr.gitlab.io/undertale-fonts/webfonts/stylesheet.css">
+    <link rel="stylesheet" href="https://lib.marios271.net/style/button.css">
+
+    <link rel="stylesheet" href="src/style.css">
+    <script defer src="src/script.js"></script>
 </head>
 <body>
     <div class="container">
+    <button class="button-normal copy-btn" id="copy-btn" onclick="copy_text()">
+        <span class="material-symbols-outlined">content_copy</span>
+    </button>
     <b>
         <p>Undertale - The Surface (UTS) Protective License</p>
         <p>Copyright (c) MarioS271 / Senf56k / Crowant <span id="currentYear"></span><p>
@@ -37,9 +45,34 @@
     </div>
 </body>
 </html>
-<script defer>
-document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+<script>
+const LICENSE_COPY_TEXT = `Undertale - The Surface (UTS) Protective License
+
+Copyright (c) MarioS271 / Senf56k / Crowant ${new Date().getFullYear()}
+
+Permission is hereby granted, free of charge, to any person
+obtaining a copy of this software in any form and associated
+documentation files (the "Software"), to use, modify and
+compile the Software, subject to the following conditions:
+
+ - The software may not be used for commercial purposes and may
+   not be redistributed.
+
+ - The above copyright notice and this permission notice shall be
+   included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+`;
 </script>
+
 <style>
 :root {
     --font-family: "Determination Mono";
@@ -51,7 +84,7 @@ document.getElementById("currentYear").textContent = new Date().getFullYear();
 }
 
 body {
-    background-image: url("undertale-surface/background.png");
+    background-image: url("src/undertale-surface/background.png");
     background-blend-mode: overlay;
 }
 </style>
