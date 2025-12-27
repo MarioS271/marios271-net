@@ -23,6 +23,7 @@ header li { list-style: none; }
     top: 28px;
     left: 110px;
     transition: 0.2s ease;
+    margin-left: 5px;
 }
 #header-logo {
     position: relative;
@@ -30,6 +31,7 @@ header li { list-style: none; }
     left: 8px;
     width: 64px;
     height: auto;
+    transition: 0.2s ease;
 }
 #header-branding-interaction {
     z-index: 101;
@@ -40,7 +42,8 @@ header li { list-style: none; }
     height: 80px;
     cursor: pointer;
 }
-#header-branding-interaction:hover + #header-branding { letter-spacing: 3px; }
+#header-branding-interaction:hover ~ #header-branding { letter-spacing: 3px; margin-left: 10px; }
+#header-branding-interaction:hover ~ #header-logo { transform: scale(115%); }
 .hb-menu {
     display: none;
     cursor: pointer;
