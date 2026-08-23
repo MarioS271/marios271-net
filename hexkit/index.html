@@ -16,55 +16,105 @@
 <body>
     <header></header>
     <main>
-        <div class="hk-page">
-
-            <div class="hk-input-section">
-                <input class="hk-input" id="hk-input" type="text" placeholder="0x..." autocomplete="off" spellcheck="false">
-                <p class="hk-hint" id="hk-hint">Enter a number to inspect</p>
+        <div class="tab-bar-wrap">
+            <div class="tab-bar">
+                <button class="tab active" onclick="switchTab('address')">address</button>
+                <button class="tab" onclick="switchTab('units')">units</button>
             </div>
-
-            <div class="hk-section">
-                <h3 class="hk-section-title">Base Conversions</h3>
-                <div class="hk-cards">
-                    <div class="hk-card">
-                        <div class="hk-card-label">Decimal</div>
-                        <div class="hk-card-value" id="hk-dec">—</div>
-                    </div>
-                    <div class="hk-card">
-                        <div class="hk-card-label">Hexadecimal</div>
-                        <div class="hk-card-value" id="hk-hex">—</div>
-                    </div>
-                    <div class="hk-card">
-                        <div class="hk-card-label">Binary</div>
-                        <div class="hk-card-value hk-binary" id="hk-bin">—</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hk-section">
-                <h3 class="hk-section-title">Bit Pattern</h3>
-                <div class="hk-bits-scroll">
-                    <div class="hk-bits-grid" id="hk-bits-grid"></div>
-                </div>
-            </div>
-
-            <div class="hk-section">
-                <h3 class="hk-section-title">Alignment</h3>
-                <div class="hk-align-table" id="hk-align-table"></div>
-                <div class="hk-legend">
-                    <span class="hk-legend-item">
-                        <span class="hk-legend-swatch hk-cell-boundary"></span>alignment boundary
-                    </span>
-                    <span class="hk-legend-item">
-                        <span class="hk-legend-swatch hk-cell-you-aligned"></span>your address (aligned)
-                    </span>
-                    <span class="hk-legend-item">
-                        <span class="hk-legend-swatch hk-cell-you-unaligned"></span>your address (unaligned)
-                    </span>
-                </div>
-            </div>
-
         </div>
+
+        <section id="tab-address">
+            <div class="hk-page">
+
+                <div class="hk-input-section">
+                    <input class="hk-input" id="hk-input" type="text" placeholder="0x..." autocomplete="off" spellcheck="false">
+                    <p class="hk-hint" id="hk-hint">Enter a number to inspect</p>
+                </div>
+
+                <div class="hk-section">
+                    <h3 class="hk-section-title">Base Conversions</h3>
+                    <div class="hk-cards">
+                        <div class="hk-card">
+                            <div class="hk-card-label">Decimal</div>
+                            <div class="hk-card-value" id="hk-dec"></div>
+                        </div>
+                        <div class="hk-card">
+                            <div class="hk-card-label">Hexadecimal</div>
+                            <div class="hk-card-value" id="hk-hex"></div>
+                        </div>
+                        <div class="hk-card">
+                            <div class="hk-card-label">Binary</div>
+                            <div class="hk-card-value hk-binary" id="hk-bin"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hk-section">
+                    <h3 class="hk-section-title">Bit Pattern</h3>
+                    <div class="hk-bits-scroll">
+                        <div class="hk-bits-grid" id="hk-bits-grid"></div>
+                    </div>
+                </div>
+
+                <div class="hk-section">
+                    <h3 class="hk-section-title">Alignment</h3>
+                    <div class="hk-align-table" id="hk-align-table"></div>
+                    <div class="hk-legend">
+                        <span class="hk-legend-item">
+                            <span class="hk-legend-swatch hk-cell-boundary"></span>alignment boundary
+                        </span>
+                        <span class="hk-legend-item">
+                            <span class="hk-legend-swatch hk-cell-you-aligned"></span>your address (aligned)
+                        </span>
+                        <span class="hk-legend-item">
+                            <span class="hk-legend-swatch hk-cell-you-unaligned"></span>your address (unaligned)
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="tab-units" style="display:none">
+            <div class="hk-page">
+
+                <div class="hk-input-section">
+                    <input class="hk-input" id="uc-input" type="text" placeholder="2 MiB" autocomplete="off" spellcheck="false">
+                    <p class="hk-hint" id="uc-hint">Enter a size like 2 MiB, 512 MB, 0x8000 KiB</p>
+                </div>
+
+                <div class="hk-section">
+                    <h3 class="hk-section-title">Raw Byte Count</h3>
+                    <div class="hk-cards">
+                        <div class="hk-card">
+                            <div class="hk-card-label">Bytes (decimal)</div>
+                            <div class="hk-card-value" id="uc-dec"></div>
+                        </div>
+                        <div class="hk-card">
+                            <div class="hk-card-label">Bytes (hex)</div>
+                            <div class="hk-card-value" id="uc-hex"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hk-section" id="uc-iec-section" style="display:none">
+                    <h3 class="hk-section-title">Binary units (IEC)</h3>
+                    <div id="uc-iec-table" class="uc-unit-table"></div>
+                </div>
+
+                <div class="hk-section" id="uc-si-section" style="display:none">
+                    <h3 class="hk-section-title">Decimal units (SI)</h3>
+                    <div id="uc-si-table" class="uc-unit-table"></div>
+                </div>
+
+                <div class="hk-section" id="uc-kernel-section" style="display:none">
+                    <h3 class="hk-section-title">Kernel-relevant</h3>
+                    <div class="hk-cards" id="uc-kernel-cards"></div>
+                </div>
+
+
+            </div>
+        </section>
     </main>
     <footer></footer>
 </body>
