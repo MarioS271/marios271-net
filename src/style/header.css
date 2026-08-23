@@ -78,7 +78,7 @@ header:has(#header-branding-interaction:hover) { --glow-stop: 60%; }
     .header-links {
         position: absolute;
         flex-direction: column;
-        background-color: #505050bb;
+        background-color: var(--container-color);
         grid: 50%;
         left: 0%;
         top: -300px;
