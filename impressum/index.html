@@ -9,33 +9,68 @@
     <script src="https://src.marios271.net/script/init-accent-color.js"></script>
     <link rel="stylesheet" href="https://src.marios271.net/style/global.css">
     <script defer src="https://src.marios271.net/script/global.js"></script>
+
+    <link rel="stylesheet" href="style/lang-toggle.css">
+    <script defer src="script/lang-toggle.js"></script>
 </head>
 <body>
     <header></header>
     <main>
-        <div class="container wide">
-            <h2>Impressum</h2>
+        <div class="container wide" style="position: relative">
+            <button class="button-normal" id="lang-toggle-btn">
+                <div class="flag-combo">
+                    <img class="flag-half flag-half-a" id="flag-half-a" src="" alt="">
+                    <img class="flag-half flag-half-b" id="flag-half-b" src="" alt="">
+                </div>
+            </button>
+            <h2>
+                <span class="lang-de">Impressum</span>
+                <span class="lang-en">Legal Notice</span>
+            </h2>
 
             <br>
 
-            <h4>Informationspflicht gemäß § 5 ECG</h4>
-            <p>Mario Scholze</p>
-            <p>Österreich</p>
-            <p>E-Mail: <a class="link-accent" href="mailto:dev.marios271@gmail.com">dev.marios271@gmail.com</a></p>
+            <div class="lang-de">
+                <h4>Informationspflicht gemäß § 5 ECG</h4>
+                <p>Mario Scholze</p>
+                <p>Österreich</p>
+                <p>Email: <a class="link-accent" href="mailto:dev.marios271@gmail.com">dev.marios271@gmail.com</a></p>
 
-            <br>
+                <br>
 
-            <h4>Offenlegung gemäß § 25 MedienG</h4>
-            <p><strong>Medieninhaber:</strong> Mario Scholze</p>
-            <p><strong>Grundlegende Richtung:</strong> Private Webseite zur Präsentation von Softwareprojekten und Bereitstellung kostenloser Web-Tools ohne kommerzielle Absicht.</p>
+                <h4>Offenlegung gemäß § 25 MedienG</h4>
+                <p><strong>Medieninhaber:</strong> Mario Scholze, Österreich</p>
+                <p><strong>Grundlegende Richtung:</strong> Private Webseite zur Präsentation von Softwareprojekten und Bereitstellung kostenloser Web-Tools ohne kommerzielle Absicht.</p>
 
-            <br>
+                <br>
 
-            <p><small>
-                <strong>Hinweis:</strong> Diese Website wird ausschließlich privat und ohne wirtschaftlichen Zweck betrieben. 
-                Nach Einschätzung des Betreibers besteht daher keine vollständige Impressumspflicht gemäß § 5 ECG. 
-                Für Anfragen steht die oben angeführte E-Mail-Adresse zur Verfügung.
-            </small></p>
+                <p><small>
+                    <strong>Hinweis:</strong> Diese Website wird ausschließlich privat und ohne wirtschaftlichen Zweck betrieben.
+                    Nach Einschätzung des Betreibers besteht daher keine vollständige Impressumspflicht gemäß § 5 ECG.
+                    Für Anfragen steht die oben angeführte E-Mail-Adresse zur Verfügung.
+                </small></p>
+            </div>
+
+            <div class="lang-en">
+                <h4>Disclosure pursuant to § 5 ECG</h4>
+                <p>Mario Scholze</p>
+                <p>Austria</p>
+                <p>Email: <a class="link-accent" href="mailto:dev.marios271@gmail.com">dev.marios271@gmail.com</a></p>
+
+                <br>
+
+                <h4>Disclosure pursuant to § 25 MedienG</h4>
+                <p><strong>Media owner:</strong> Mario Scholze, Austria</p>
+                <p><strong>Basic direction:</strong> Private website for presenting software projects and providing free web tools without commercial intent.</p>
+
+                <br>
+
+                <p><small>
+                    <strong>Note:</strong> This website is operated exclusively for private purposes and without any commercial interest.
+                    The operator therefore considers a full legal notice obligation under § 5 ECG to be inapplicable.
+                    For inquiries, the email address listed above is available.
+                </small></p>
+            </div>
         </div>
     </main>
     <footer></footer>
