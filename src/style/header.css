@@ -1,5 +1,14 @@
+@property --glow-stop {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 30%;
+}
+
 header {
-    background-color: #505050bb;
+    --glow-stop: 30%;
+    background-color: var(--container-color);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--accent-color) 60%, transparent) 0%, var(--container-color) var(--glow-stop));
+    transition: --glow-stop 0.5s ease;
     width: 100%;
     height: 110px;
     z-index: 99;
@@ -43,7 +52,8 @@ header li { list-style: none; }
     cursor: pointer;
 }
 #header-branding-interaction:hover ~ #header-branding { letter-spacing: 3px; margin-left: 10px; }
-#header-branding-interaction:hover ~ #header-logo { transform: scale(115%); }
+#header-branding-interaction:hover ~ #header-logo { transform: scale(107.5%); }
+header:has(#header-branding-interaction:hover) { --glow-stop: 60%; }
 .hb-menu {
     display: none;
     cursor: pointer;

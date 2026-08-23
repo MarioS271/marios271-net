@@ -5,8 +5,14 @@ details a {
     display: flex;
     margin-left: 40px;
 }
-details[open] {
+details details {
+    margin-left: 40px;
+}
+#container-projects > details[open] {
     margin-bottom: 30px;
+}
+details details[open] {
+    margin-bottom: 10px;
 }
 
 #show-hide-button-projects {

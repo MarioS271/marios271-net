@@ -1,0 +1,26 @@
+@import url("https://lib.marios271.net/style/text.css");
+@import url("https://lib.marios271.net/style/background.css");
+@import url("https://lib.marios271.net/style/container.css");
+@import url("https://lib.marios271.net/style/link.css");
+@import url("https://lib.marios271.net/style/button.css");
+@import url("./container.css");
+@import url("./button-container.css");
+@import url("./header.css");
+@import url("./footer.css");
+@import url("https://lib.marios271.net/constraint/prevent-text-selection.css");
+
+@media(max-width: 400px) { * { display: none; } }
+html { color-scheme: dark; }
+
+:root {
+    --font-family: Poppins;
+    --font-size: 27px;
+    --button-font-size: 19px;
+
+    --background-color: #202020;
+    --container-color: #303030;
+    --text-color: #ffffff;
+    --link-color: #ffffff;
+
+    --button-padding: 14px 20px;
+}

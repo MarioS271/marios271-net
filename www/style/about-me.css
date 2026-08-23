@@ -20,5 +20,14 @@
 .cards img {
     height: 35px;
     width: auto;
-    border-radius: 15px;
+    border-radius: 8px;
+}
+
+.contact-me {
+    margin-top: -15px;
+    margin-bottom: 25px;
+}
+
+.contact-me a {
+    font-size: 23px;
 }

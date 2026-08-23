@@ -1,0 +1,93 @@
+[
+    {
+        "category": "Embedded",
+        "open": true,
+        "children": [
+            {
+                "name": "Ferrite",
+                "description": "An operating system kernel, designed to be ABI-compatible with the linux kernel aswell as add new functionality to it. Written in Rust.",
+                "url": "https://github.com/MarioS271/ferrite_os"
+            },
+            {
+                "category": "ESP32",
+                "open": false,
+                "children": [
+                    {
+                        "name": "Boboter",
+                        "description": "A versatile ESP-IDF firmware for the Robot built in the HTL St. Pölten's EL department",
+                        "url": "https://github.com/MarioS271/Boboter"
+                    },
+                    {
+                        "name": "LED Controller",
+                        "description": "ESP32_LED_Controller is a lightweight LED controller firmware for the ESP32-C3 microcontroller.",
+                        "url": "https://github.com/MarioS271/ESP32_LED_Controller"
+                    },
+                    {
+                        "name": "MAX30102 Pulseoxymeter",
+                        "description": "An ESP-IDF based ESP32 firmware for a DIY pulse oxymeter which uses an ESP32-C3 Supermini and a MAX30102 pulseoxymeter.",
+                        "url": "https://github.com/MarioS271/ESP32_Pulseoxymeter"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "category": "Desktop",
+        "open": true,
+        "children": [
+            {
+                "category": "Apps",
+                "open": true,
+                "children": [
+                    {
+                        "name": "Thermals",
+                        "description": "A desktop app for displaying thermal and load information about your machine, written in Java.",
+                        "url": "https://github.com/MarioS271/thermals"
+                    }
+                ]
+            },
+            {
+                "category": "Minecraft Java Mods",
+                "open": false,
+                "children": [
+                    {
+                        "name": "CatVision",
+                        "description": "A minecraft mod which gives you Night Vision, even if you aren't a server operator. Inspired by CatEyes by Tee6! :)",
+                        "url": "https://modrinth.com/mod/catvision"
+                    },
+                    {
+                        "name": "CoordsCopy",
+                        "description": "A minecraft mod which enables you to copy player and block coordinates with the press of a button.",
+                        "url": "https://modrinth.com/mod/coordscopy"
+                    },
+                    {
+                        "name": "BetterLogStrip",
+                        "description": "A mod to improve log stripping and prevent accidentally ruining your base when holding an axe.",
+                        "url": "https://modrinth.com/mod/betterlogstrip"
+                    },
+                    {
+                        "name": "QuickCommands",
+                        "description": "A minecraft mod with GUIs for easy access to useful commands.",
+                        "url": "https://modrinth.com/mod/quickcommands"
+                    }
+                ]
+            },
+            {
+                "category": "Unity",
+                "open": false,
+                "children": [
+                    {
+                        "name": "CargoFS",
+                        "description": "A simple Flight Simulator made in Unity together with a group of people at the USTP (formerly FH) St. Pölten, Austria.",
+                        "url": "https://github.com/MarioS271/CargoFS"
+                    },
+                    {
+                        "name": "100 Days",
+                        "description": "A simple Simulation Game made in Unity together with a group of people at the USTP (formerly FH) St. Pölten, Austria.",
+                        "url": "https://github.com/MarioS271/100_Days"
+                    }
+                ]
+            }
+        ]
+    }
+]
