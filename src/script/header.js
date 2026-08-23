@@ -1,7 +1,7 @@
 document.querySelector('header').innerHTML = `
     <nav class="header-bar">
         <div id="header-branding-interaction" onclick="redirect('https://www.marios271.net/')"></div>
-        <img id="header-logo" src="../src/logo.png" alt="logo">
+        <img id="header-logo" src="https://src.marios271.net/logo.png" alt="logo">
         <b id="header-branding">MarioS271</b>
 
         <ul class="header-links">
