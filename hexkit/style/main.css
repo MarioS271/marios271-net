@@ -308,7 +308,7 @@ main {
 .tab-bar-wrap {
     position: sticky;
     top: 1rem;
-    z-index: 100;
+    z-index: 90;
     display: flex;
     justify-content: center;
     padding: 12px 0 0;
