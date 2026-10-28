@@ -21,11 +21,6 @@
                         "name": "LED Controller",
                         "description": "ESP32_LED_Controller is a lightweight LED controller firmware for the ESP32-C3 microcontroller.",
                         "url": "https://github.com/MarioS271/ESP32_LED_Controller"
-                    },
-                    {
-                        "name": "MAX30102 Pulseoxymeter",
-                        "description": "An ESP-IDF based ESP32 firmware for a DIY pulse oxymeter which uses an ESP32-C3 Supermini and a MAX30102 pulseoxymeter.",
-                        "url": "https://github.com/MarioS271/ESP32_Pulseoxymeter"
                     }
                 ]
             }
@@ -40,9 +35,19 @@
                 "open": true,
                 "children": [
                     {
+                        "name": "Simple Chat",
+                        "description": "A simple CLI LAN messenger",
+                        "url": "https://github.com/MarioS271/simple-chat"
+                    },
+                    {
                         "name": "Thermals",
                         "description": "A desktop app for displaying thermal and load information about your machine, written in Java.",
                         "url": "https://github.com/MarioS271/thermals"
+                    },
+                    {
+                        "name": "Relaxing TTY",
+                        "description": "A small C program that turns an idle terminal into a cycling display which alternates between a clock and random visual animations.",
+                        "url": "https://github.com/MarioS271/relaxing-tty"
                     }
                 ]
             },
