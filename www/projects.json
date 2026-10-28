@@ -6,7 +6,7 @@
             {
                 "name": "Ferrite",
                 "description": "An operating system kernel, designed to be ABI-compatible with the linux kernel aswell as add new functionality to it. Written in Rust.",
-                "url": "https://github.com/MarioS271/ferrite_os"
+                "url": "https://ferrite.marios271.net"
             },
             {
                 "category": "ESP32",

@@ -3,12 +3,27 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
-    <title>Impressum - MarioS271</title>
+    <title>Ferrite OS - MarioS271</title>
     <link rel="icon" href="https://src.marios271.net/icon.ico">
 
     <script src="https://src.marios271.net/script/init-accent-color.js"></script>
     <link rel="stylesheet" href="https://src.marios271.net/style/global.css">
     <script defer src="https://src.marios271.net/script/global.js"></script>
+
+    <style>
+        .container.preview { box-sizing: border-box; min-width: min(890px, 100%); }
+
+        @media (max-width: 930px) {
+            .container {
+                box-sizing: border-box;
+                flex: 1 1 100%;
+                width: 100%;
+                max-width: none;
+                margin-left: 0;
+                margin-right: 0;
+            }
+        }
+    </style>
 
     <link rel="stylesheet" href="style/lang-toggle.css">
     <script defer src="script/lang-toggle.js"></script>
@@ -16,7 +31,28 @@
 <body>
     <header></header>
     <main>
-        <p>Ferrite webpage, docs and more coming sometime soon...</p>
+        <div class="container">
+            <div style="text-align: center">
+                <img src="media/ferrite_logo_full_250.png" style="width: 300px; max-width: 100%; height: auto">
+            </div>
+
+            <p class="text-22px" style="margin-top: 30px">
+                An OS kernel, build from the ground up to be modern, clean, optimized and do it right. Written in Rust.
+            </p>
+
+            <div style="text-align: center; margin-top: 35px">
+                <button class="button-outline" onclick="window.location.assign('https://docs.ferrite.marios271.net')">View the Rustdoc</button>
+            </div>
+        </div>
+
+        <div class="container preview">
+            <div style="text-align: center">
+                <h5 style="margin-bottom: 35px">
+                    The kernel booting in QEMU (<a class="link-accent-hoveronly" href="https://github.com/MarioS271/ferrite_os/releases/v0.0.1">Release v0.0.1</a>)
+                </h5>
+                <video src="media/preview.mp4" controls style="width: 100%; max-width: 700px; height: auto; border-radius: 15px"></video>
+            </div>
+        </div>
     </main>
     <footer></footer>
 </body>
