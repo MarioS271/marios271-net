@@ -6,7 +6,7 @@ document.querySelector('header').innerHTML = `
 
         <ul class="header-links">
             <li class="header-link-item">&nbsp;<a class="link-accent-hoveronly" onclick="window.location.assign(accentUrl('https://ferrite.marios271.net'))">Ferrite</a>&nbsp;</li>
-            <li class="header-link-item">&nbsp;<a class="link-accent-hoveronly" onclick="window.location.assign(accentUrl('https://hexkit.marios271.net'))">Hexkit</a>&nbsp;</li>
+            <li class="header-link-item">&nbsp;<a class="link-accent-hoveronly" onclick="window.location.assign('https://ee-guide.marios271.net')">EE-Guide</a>&nbsp;</li>
         </ul>
         <div class="hb-menu">
             <span class="hb-bar" id="hb-bar-1"></span>
