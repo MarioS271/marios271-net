@@ -1,97 +1,115 @@
 [
     {
-        "category": "Embedded",
+        "category": "Software",
         "open": true,
         "children": [
             {
-                "name": "Ferrite",
-                "description": "An operating system kernel, designed to be ABI-compatible with the linux kernel aswell as add new functionality to it. Written in Rust.",
-                "url": "https://ferrite.marios271.net"
+                "category": "Embedded",
+                "open": true,
+                "children": [
+                    {
+                        "name": "Ferrite",
+                        "description": "An operating system kernel, designed to be ABI-compatible with the linux kernel aswell as add new functionality to it. Written in Rust.",
+                        "url": "https://ferrite.marios271.net"
+                    },
+                    {
+                        "category": "ESP32",
+                        "open": false,
+                        "children": [
+                            {
+                                "name": "Boboter",
+                                "description": "A versatile ESP-IDF firmware for the Robot built in the HTL St. Pölten's EL department",
+                                "url": "https://github.com/MarioS271/Boboter"
+                            },
+                            {
+                                "name": "LED Controller",
+                                "description": "ESP32_LED_Controller is a lightweight LED controller firmware for the ESP32-C3 microcontroller.",
+                                "url": "https://github.com/MarioS271/ESP32_LED_Controller"
+                            }
+                        ]
+                    }
+                ]
             },
             {
-                "category": "ESP32",
+                "category": "Desktop",
                 "open": false,
                 "children": [
                     {
-                        "name": "Boboter",
-                        "description": "A versatile ESP-IDF firmware for the Robot built in the HTL St. Pölten's EL department",
-                        "url": "https://github.com/MarioS271/Boboter"
+                        "category": "Apps",
+                        "open": true,
+                        "children": [
+                            {
+                                "name": "Simple Chat",
+                                "description": "A simple CLI LAN messenger",
+                                "url": "https://github.com/MarioS271/simple-chat"
+                            },
+                            {
+                                "name": "Thermals",
+                                "description": "A desktop app for displaying thermal and load information about your machine, written in Java.",
+                                "url": "https://github.com/MarioS271/thermals"
+                            },
+                            {
+                                "name": "Relaxing TTY",
+                                "description": "A small C program that turns an idle terminal into a cycling display which alternates between a clock and random visual animations.",
+                                "url": "https://github.com/MarioS271/relaxing-tty"
+                            }
+                        ]
                     },
                     {
-                        "name": "LED Controller",
-                        "description": "ESP32_LED_Controller is a lightweight LED controller firmware for the ESP32-C3 microcontroller.",
-                        "url": "https://github.com/MarioS271/ESP32_LED_Controller"
+                        "category": "Minecraft Java Mods",
+                        "open": false,
+                        "children": [
+                            {
+                                "name": "CatVision",
+                                "description": "A minecraft mod which gives you Night Vision, even if you aren't a server operator. Inspired by CatEyes by Tee6! :)",
+                                "url": "https://modrinth.com/mod/catvision"
+                            },
+                            {
+                                "name": "CoordsCopy",
+                                "description": "A minecraft mod which enables you to copy player and block coordinates with the press of a button.",
+                                "url": "https://modrinth.com/mod/coordscopy"
+                            },
+                            {
+                                "name": "BetterLogStrip",
+                                "description": "A mod to improve log stripping and prevent accidentally ruining your base when holding an axe.",
+                                "url": "https://modrinth.com/mod/betterlogstrip"
+                            },
+                            {
+                                "name": "QuickCommands",
+                                "description": "A minecraft mod with GUIs for easy access to useful commands.",
+                                "url": "https://modrinth.com/mod/quickcommands"
+                            }
+                        ]
+                    },
+                    {
+                        "category": "Unity",
+                        "open": false,
+                        "children": [
+                            {
+                                "name": "CargoFS",
+                                "description": "A simple Flight Simulator made in Unity together with a group of people at the USTP (formerly FH) St. Pölten, Austria.",
+                                "url": "https://github.com/MarioS271/CargoFS"
+                            },
+                            {
+                                "name": "100 Days",
+                                "description": "A simple Simulation Game made in Unity together with a group of people at the USTP (formerly FH) St. Pölten, Austria.",
+                                "url": "https://github.com/MarioS271/100_Days"
+                            }
+                        ]
                     }
                 ]
             }
         ]
     },
+
     {
-        "category": "Desktop",
+        "category": "Hardware",
         "open": true,
         "children": [
             {
-                "category": "Apps",
-                "open": true,
-                "children": [
-                    {
-                        "name": "Simple Chat",
-                        "description": "A simple CLI LAN messenger",
-                        "url": "https://github.com/MarioS271/simple-chat"
-                    },
-                    {
-                        "name": "Thermals",
-                        "description": "A desktop app for displaying thermal and load information about your machine, written in Java.",
-                        "url": "https://github.com/MarioS271/thermals"
-                    },
-                    {
-                        "name": "Relaxing TTY",
-                        "description": "A small C program that turns an idle terminal into a cycling display which alternates between a clock and random visual animations.",
-                        "url": "https://github.com/MarioS271/relaxing-tty"
-                    }
-                ]
-            },
-            {
-                "category": "Minecraft Java Mods",
-                "open": false,
-                "children": [
-                    {
-                        "name": "CatVision",
-                        "description": "A minecraft mod which gives you Night Vision, even if you aren't a server operator. Inspired by CatEyes by Tee6! :)",
-                        "url": "https://modrinth.com/mod/catvision"
-                    },
-                    {
-                        "name": "CoordsCopy",
-                        "description": "A minecraft mod which enables you to copy player and block coordinates with the press of a button.",
-                        "url": "https://modrinth.com/mod/coordscopy"
-                    },
-                    {
-                        "name": "BetterLogStrip",
-                        "description": "A mod to improve log stripping and prevent accidentally ruining your base when holding an axe.",
-                        "url": "https://modrinth.com/mod/betterlogstrip"
-                    },
-                    {
-                        "name": "QuickCommands",
-                        "description": "A minecraft mod with GUIs for easy access to useful commands.",
-                        "url": "https://modrinth.com/mod/quickcommands"
-                    }
-                ]
-            },
-            {
-                "category": "Unity",
-                "open": false,
-                "children": [
-                    {
-                        "name": "CargoFS",
-                        "description": "A simple Flight Simulator made in Unity together with a group of people at the USTP (formerly FH) St. Pölten, Austria.",
-                        "url": "https://github.com/MarioS271/CargoFS"
-                    },
-                    {
-                        "name": "100 Days",
-                        "description": "A simple Simulation Game made in Unity together with a group of people at the USTP (formerly FH) St. Pölten, Austria.",
-                        "url": "https://github.com/MarioS271/100_Days"
-                    }
-                ]
+                "name": "LED Matrix Display",
+                "description": "A relatively simple 14x14 RGB-LED matrix display, capable of displaying anything from static images to full fluid simulations or running tiny diffusion models on-board.",
+                "url": "https://github.com/MarioS271/led-matrix-display"
             }
         ]
     }
